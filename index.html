@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChenXR357 的个人主页</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: "Microsoft YaHei", Arial, sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            min-height: 100vh;
+            color: #fff;
+        }
+        header { text-align: center; padding: 60px 20px 40px; }
+        header h1 { font-size: 3em; letter-spacing: 4px; color: #e94560; text-shadow: 0 0 20px rgba(233,69,96,0.5); }
+        header p { margin-top: 15px; font-size: 1.2em; color: #a8b2d8; }
+        .container { max-width: 1000px; margin: 0 auto; padding: 0 20px 60px; }
+        .section-title { font-size: 1.6em; color: #e94560; border-left: 4px solid #e94560; padding-left: 15px; margin: 50px 0 25px; }
+        .projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; }
+        .card { background: rgba(255,255,255,0.05); border: 1px solid rgba(233,69,96,0.3); border-radius: 12px; padding: 28px; transition: transform 0.3s, box-shadow 0.3s; }
+        .card:hover { transform: translateY(-6px); box-shadow: 0 15px 40px rgba(233,69,96,0.2); }
+        .card h3 { font-size: 1.2em; color: #e94560; margin-bottom: 12px; }
+        .card p { color: #a8b2d8; line-height: 1.7; font-size: 0.95em; }
+        .tag { display: inline-block; background: rgba(233,69,96,0.2); color: #e94560; border: 1px solid rgba(233,69,96,0.4); border-radius: 20px; padding: 3px 12px; font-size: 0.8em; margin: 8px 4px 0 0; }
+        .skills { display: flex; flex-direction: column; gap: 16px; }
+        .skill-label { display: flex; justify-content: space-between; margin-bottom: 6px; font-size: 0.95em; color: #ccd6f6; }
+        .skill-bar { background: rgba(255,255,255,0.1); border-radius: 10px; height: 8px; overflow: hidden; }
+        .skill-fill { height: 100%; border-radius: 10px; background: linear-gradient(90deg, #e94560, #f5a623); animation: fillBar 1.5s ease-out forwards; width: 0; }
+        @keyframes fillBar { to { width: var(--target); } }
+        .contact { display: flex; gap: 20px; flex-wrap: wrap; }
+        .contact a { display: inline-flex; align-items: center; gap: 8px; color: #a8b2d8; text-decoration: none; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-radius: 8px; padding: 12px 20px; transition: all 0.3s; }
+        .contact a:hover { background: rgba(233,69,96,0.15); border-color: #e94560; color: #e94560; }
+        footer { text-align: center; padding: 30px; color: #4a5568; font-size: 0.9em; border-top: 1px solid rgba(255,255,255,0.05); }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>ChenXR357</h1>
+    <p>Java Web 开发学习者 · 热爱编程 · 持续成长</p>
+</header>
+
+<div class="container">
+
+    <h2 class="section-title">项目经历</h2>
+    <div class="projects">
+        <div class="card">
+            <h3>网上书店系统</h3>
+            <p>基于 JSP + JavaBean + Servlet 的 MVC 架构书店应用，实现书籍分类浏览、Ajax 动态加载、用户登录等功能。</p>
+            <br>
+            <span class="tag">Java</span><span class="tag">JSP</span><span class="tag">Servlet</span>
+            <span class="tag">SQLite</span><span class="tag">Ajax</span><span class="tag">Bootstrap</span>
+        </div>
+        <div class="card">
+            <h3>Servlet 容器模型实验</h3>
+            <p>学习 ServletConfig、ServletContext 的使用，实现 Servlet 之间的数据共享与请求转发，理解 Servlet 生命周期。</p>
+            <br>
+            <span class="tag">Servlet</span><span class="tag">Tomcat</span><span class="tag">Jakarta EE</span>
+        </div>
+        <div class="card">
+            <h3>会话跟踪实验</h3>
+            <p>实现 HttpSession 会话管理与 Cookie 持久化存储，掌握 Web 应用中用户状态保持的核心机制。</p>
+            <br>
+            <span class="tag">Session</span><span class="tag">Cookie</span><span class="tag">Java Web</span>
+        </div>
+        <div class="card">
+            <h3>JSP + JDBC 数据库开发</h3>
+            <p>使用 JSP 页面集成 JDBC 访问 SQLite 数据库，实现数据展示与 Ajax 局部刷新功能。</p>
+            <br>
+            <span class="tag">JSP</span><span class="tag">JDBC</span><span class="tag">SQLite</span><span class="tag">Ajax</span>
+        </div>
+    </div>
+
+    <h2 class="section-title">技术栈</h2>
+    <div class="skills">
+        <div class="skill-item">
+            <div class="skill-label"><span>Java / Java Web</span><span>75%</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="--target:75%"></div></div>
+        </div>
+        <div class="skill-item">
+            <div class="skill-label"><span>JSP / Servlet</span><span>70%</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="--target:70%"></div></div>
+        </div>
+        <div class="skill-item">
+            <div class="skill-label"><span>HTML / CSS / JavaScript</span><span>65%</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="--target:65%"></div></div>
+        </div>
+        <div class="skill-item">
+            <div class="skill-label"><span>SQL / SQLite</span><span>60%</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="--target:60%"></div></div>
+        </div>
+        <div class="skill-item">
+            <div class="skill-label"><span>Git / GitHub</span><span>50%</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="--target:50%"></div></div>
+        </div>
+    </div>
+
+    <h2 class="section-title">联系我</h2>
+    <div class="contact">
+        <a href="https://github.com/ChenXR357" target="_blank">⭐ GitHub: ChenXR357</a>
+        <a href="mailto:2052998339@qq.com">✉ 邮箱: 2052998339@qq.com</a>
+    </div>
+
+</div>
+
+<footer>© 2026 ChenXR357 · Built with HTML &amp; CSS</footer>
+
+</body>
+</html>
