@@ -43,6 +43,25 @@
 
 <div class="container">
 
+    <h2 class="section-title">图片展示</h2>
+    <div style="display:flex; gap:40px; align-items:flex-start; flex-wrap:wrap;">
+        <div style="text-align:center;">
+            <p style="color:#a8b2d8; margin-bottom:10px;">绝对路径（外部URL）</p>
+            <img src="https://avatars.githubusercontent.com/u/583231?v=4"
+                 alt="绝对路径图片"
+                 style="width:120px; height:120px; border-radius:10px; border:2px solid #e94560;">
+            <p style="color:#4a5568; font-size:0.8em; margin-top:8px;">https://avatars.githubusercontent.com/...</p>
+        </div>
+        <div style="text-align:center;">
+            <p style="color:#a8b2d8; margin-bottom:10px;">相对路径（本地文件）</p>
+            <img src="./image/1.png"
+                 alt="相对路径图片"
+                 onerror="this.style.border='2px dashed #e94560';this.alt='图片路径: ./image/1.png'"
+                 style="width:120px; height:120px; border-radius:10px; border:2px solid #e94560; object-fit:cover;">
+            <p style="color:#4a5568; font-size:0.8em; margin-top:8px;">./image/1.png</p>
+        </div>
+    </div>
+
     <h2 class="section-title">项目经历</h2>
     <div class="projects">
         <div class="card">
